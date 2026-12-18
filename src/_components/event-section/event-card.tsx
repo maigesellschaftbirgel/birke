@@ -9,10 +9,7 @@ import {
   ShareIcon,
   ShoppingCartIcon,
 } from "@heroicons/react/24/outline";
-import {
-  atcb_action,
-  ATCBActionEventConfig,
-} from "add-to-calendar-button/no-pro";
+import { atcb_action, ATCBActionEventConfig } from "add-to-calendar-button";
 import { DateTime } from "luxon";
 import { CalendarEvent } from "@/_models";
 
@@ -32,8 +29,8 @@ const EventCard: React.FC<EventCardProps> = ({ calendarEvent }) => {
     ticketLink,
   } = calendarEvent;
 
-  const dt = DateTime.fromISO(date);
-  const imageSrc = "/TEMP_DB/CALENDAR_EVENTS/IMAGES/" + image;
+  const dt = DateTime.fromISO(date, { zone: "Europe/Berlin", locale: "de" });
+  const imageSrc = "/IMAGES/" + image;
 
   const handleDownload = () => {
     const config: ATCBActionEventConfig = {

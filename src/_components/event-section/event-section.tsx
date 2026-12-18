@@ -1,6 +1,6 @@
 import { CalendarDaysIcon, PlusIcon } from "@heroicons/react/24/outline";
 import EventCard from "./event-card";
-import * as CalendarEvents from "@/_assets/TEMP_DB/CALENDAR_EVENTS.json";
+import CalendarEvents from "@/_assets/TEMP_DB/CALENDAR_EVENTS.json";
 
 const EventSection = () => {
   return (
